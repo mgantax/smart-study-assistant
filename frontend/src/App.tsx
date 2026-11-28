@@ -8,9 +8,9 @@ function App() {
 
   useEffect(() => {
     getHealth()
-      .then(setHealth)                                  // store the result in state
-      .catch((err: Error) => setError(err.message))   // keep the error text
-      .finally(() => setLoading(false));                 // always stop "loading"
+      .then(setHealth) // store the result in state
+      .catch((err: Error) => setError(err.message)) // keep the error text
+      .finally(() => setLoading(false)); // always stop "loading"
   }, []);
 
   return (
@@ -18,7 +18,11 @@ function App() {
       <h1>Smart Study Assistant </h1>
       {loading && <p>Checking backend…</p>}
       {error && <p>Backend unreachable: {error}</p>}
-      {health && <p>Backend: {health.status} at {health.timestamp}</p>}
+      {health && (
+        <p>
+          Backend: {health.status} at {health.timestamp}
+        </p>
+      )}
     </main>
   );
 }
