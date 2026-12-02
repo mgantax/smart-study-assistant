@@ -76,7 +76,13 @@
 		<dependency>
 			<groupId>org.postgresql</groupId>
 			<artifactId>postgresql</artifactId>
+			<version>42.7.15</version>
 			<scope>runtime</scope>
+		</dependency>
+		<dependency>
+			<groupId>com.anthropic</groupId>
+			<artifactId>anthropic-java</artifactId>
+			<version>3.14.0</version>
 		</dependency>
 	</dependencies>
 
